@@ -34,6 +34,10 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
   - curiosita.html: rimossi `</img>` e `</p>` di troppo.
   - galleria.html: l'`<img>` del lightbox ora la crea main.js (prima non aveva `src`, markup non valido).
   - Creata 404.html e aggiunta la classe `.actions` in style.css.
+- **2026-12-10 (larghezze)**:
+  - privacy, obiettivo e 404 passano da `<div class="wrap prose">` a `<div class="wrap">`. Prima `.prose` restringeva l'intero contenitore a 68ch, centrato; ora è largo come nelle altre pagine e i paragrafi restano a 68ch tramite `.wrap>p`.
+  - Aggiunto `footer .wrap>p{max-width:none}` per allargare la nota privacy del footer.
+  - Regola: non usare `.prose` sullo stesso elemento di `.wrap`.
 - **Falsi positivi noti del validatore html5validator** (versione datata): `fetchpriority` sulle img e le proprietà CSS moderne (`inset`, `aspect-ratio`, `var()`…).
 
 ## Da fare / idee

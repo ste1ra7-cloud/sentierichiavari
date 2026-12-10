@@ -196,6 +196,7 @@ footer h2{font-size:1.05rem;margin-top:1.5rem;color:var(--yellow)}
 footer a{color:#e8ece7}
 footer a:hover{color:var(--yellow)}
 footer hr{height:1px;background:var(--line);margin:1.5rem 0}
+footer .wrap>p{max-width:none}
 .copy{padding-top:1rem;font-size:.85rem;color:var(--muted)}
 
 /* Torna su */
