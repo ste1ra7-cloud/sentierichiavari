@@ -29,7 +29,7 @@ p{margin:0 0 1rem}
 p,li,dd{hyphens:auto;overflow-wrap:break-word}
 hr{height:24px;border:0;background:var(--creuza);margin:2.5rem 0}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
-.prose,.wrap>p,.section>p,.section>h2,.section>h3,.section>ul:not(.dl){max-width:var(--measure)}
+.prose,.section>p,.section>h2,.section>h3,.section>ul:not(.dl){max-width:var(--measure)}
 .center{text-align:center}
 .center>*,.center .prose{margin-inline:auto}
 .i{width:1em;height:1em;fill:currentColor;vertical-align:-.125em;flex:none}
