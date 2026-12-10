@@ -9,10 +9,7 @@
   --yellow:#ffc21a;--green:#3fd35b;--blue:#2bb8f5;--brick:#e0573a;
   --wrap:74rem;--measure:68ch;--pad:clamp(1rem,4vw,2.5rem);--gap:clamp(1rem,2.5vw,1.75rem);
   --r:14px;
-  /* motivo "creuza": lastricato di mattoni con ciottoli ai lati */
-  /*--creuza:radial-gradient(circle,#a4ab9f 0 2.2px,transparent 2.8px) 0 0/9px 7px repeat-x,
-           radial-gradient(circle,#a4ab9f 0 2.2px,transparent 2.8px) 4px 100%/9px 7px repeat-x,
-           repeating-linear-gradient(90deg,#d45a33 0 22px,#7a2c17 22px 24px) 0 50%/100% 10px no-repeat;*/
+
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
