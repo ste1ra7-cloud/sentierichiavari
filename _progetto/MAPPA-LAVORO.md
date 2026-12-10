@@ -1,0 +1,41 @@
+# Sentieri Chiavari — mappa del lavoro
+
+Sito statico: www.sentierichiavari.it, servito da GitHub Pages (file CNAME). Il dominio è su Aruba e i DNS puntano a GitHub.
+La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle che iniziano con `_`.
+
+## Struttura
+| File | Contenuto |
+|---|---|
+| index.html | Home: hero con logo, 3 riquadri, testo introduttivo, cartine, donazione PayPal |
+| percorsi.html | 12 itinerari con segnavia, scheda tempi e dislivelli, download di cartine e KML, ciclabili |
+| anteprima.html | Mappa Google My Maps caricata al clic (linkata solo da percorsi.html) |
+| curiosita.html | Fioriture, mulini, scaffa, edicole votive, sorgenti |
+| galleria.html | Galleria foto con lightbox (`<dialog>`) |
+| video.html | Video YouTube nocookie caricati al clic |
+| obiettivo.html, contatti.html, privacy.html | Pagine di testo |
+| 404.html | Pagina di errore: percorsi assoluti `/…` e `noindex` |
+| css/style.css | Unico foglio di stile (font Montserrat locali) |
+| js/main.js | Menu mobile, anno nel copyright, torna su, embed al clic, lightbox |
+| sitemap.xml, robots.txt | SEO (la sitemap non include la 404) |
+| img/, kml/, fonts/ | Risorse. La cartina PDF (img/carta_sentieri_chiavari.pdf, 14,6 MB) NON va toccata |
+
+## Regole del codice
+- CSP via `<meta>`: solo `'self'`. Quindi niente `style=""`, niente `<style>`, niente script inline e niente handler `on…`. Le immagini possono venire solo dal sito, non da `data:`.
+- Ogni pagina ha: canonical assoluto, Open Graph (l'immagine è l'header della pagina, 1920 px) e `twitter:card`.
+- Le immagini hanno sempre `alt`, `width` e `height`. Quelle sotto la piega usano `loading="lazy"`.
+- I link esterni con `target="_blank"` hanno `rel="noopener"`.
+
+## Registro interventi
+- **2026-12-10**: revisione del codice e validazione W3C.
+  - Creati sitemap.xml e robots.txt.
+  - Aggiunti canonical e Open Graph su 9 pagine.
+  - Nuova meta description per percorsi.html (prima era uguale a quella della home).
+  - Link al CAI portato a https.
+  - curiosita.html: rimossi `</img>` e `</p>` di troppo.
+  - galleria.html: l'`<img>` del lightbox ora la crea main.js (prima non aveva `src`, markup non valido).
+  - Creata 404.html e aggiunta la classe `.actions` in style.css.
+- **Falsi positivi noti del validatore html5validator** (versione datata): `fetchpriority` sulle img e le proprietà CSS moderne (`inset`, `aspect-ratio`, `var()`…).
+
+## Da fare / idee
+- Valutare una versione più leggera della carta PDF da affiancare all'originale.
+- Inviare la sitemap a Google Search Console dopo il push.

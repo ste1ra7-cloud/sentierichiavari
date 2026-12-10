@@ -209,3 +209,5 @@ footer hr{height:1px;background:var(--line);margin:1.5rem 0}
   .intro .photos{grid-template-columns:1fr;margin-top:3.5rem;position:sticky;top:90px}
   .intro .photos img{aspect-ratio:16/10}
 }
+
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}

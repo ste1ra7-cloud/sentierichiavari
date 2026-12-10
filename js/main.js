@@ -48,7 +48,9 @@
   var links = Array.prototype.slice.call(d.querySelectorAll('.gallery a'));
   var box = d.getElementById('lightbox');
   if (!links.length || !box || !box.showModal) return;
-  var img = box.querySelector('img'), cap = box.querySelector('figcaption'), cur = 0;
+  var img = d.createElement('img'), cap = box.querySelector('figcaption'), cur = 0;
+  img.alt = '';
+  box.querySelector('figure').prepend(img);
   function show(i) {
     cur = (i + links.length) % links.length;
     img.src = links[cur].href;
