@@ -125,7 +125,7 @@ main{padding-bottom:3rem}
 .maps img{margin:1rem auto 1.25rem;border-radius:8px}
 
 /* Scheda itinerario: dati a lato su schermi larghi */
-.itin+.itin{border-top:1px solid var(--line);margin-top:1.5rem}
+.itin~.section{border-top:1px solid var(--line);margin-top:1.5rem}
 .facts{display:grid;grid-template-columns:minmax(6.5rem,auto) 1fr;gap:.4rem 1rem;margin:0 0 1.25rem;padding:1rem 1.1rem;background:var(--s1);border-radius:var(--r);border-top:5px solid var(--green);font-size:.92rem}
 .facts dt{color:var(--green);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;padding-top:.15em}
 .facts dd{margin:0;color:#fff}
