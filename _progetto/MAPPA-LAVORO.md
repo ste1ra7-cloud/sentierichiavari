@@ -42,6 +42,7 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
   - galleria.html: alt delle foto compilati dall'utente; riunito un tag `<a>` spezzato prima di vie-ardesia-07; corretti refusi e grafie negli alt.
   - style.css: il separatore tra le sezioni di percorsi.html passa da `.itin+.itin` a `.itin~.section`, così compare anche prima di Sentiero Liguria, Lungo Entella e Ciclovia dell'Ardesia (sezioni senza `.itin`).
 - **2026-12-10 (home)**: in index.html aggiunto il blocco "Carta escursionistica ufficiale delle Creuze di Chiavari" (Comune di Chiavari). È un embed Google My Maps caricato al clic (`.embed.map`), messo tra le cartine e la donazione; aggiunto il simbolo `i-map` allo sprite. È la stessa mappa (stesso `mid`) di anteprima.html. Privacy invariata: la sezione "Contenuti di terze parti" copre già la mappa.
+- **2026-12-10 (privacy)**: la sezione "Dati di navigazione" diventa "Hosting e dati di navigazione": GitHub Pages (USA), log degli IP per sicurezza, trasferimenti negli USA con EU-U.S. Data Privacy Framework e SCC. Aggiornata la data a dicembre 2026. Non servono banner cookie: niente analytics, font locali, embed Google caricati al clic, social solo come link, nessun modulo di contatto (solo mailto).
 - **Falsi positivi noti del validatore html5validator** (versione datata): `fetchpriority` sulle img e le proprietà CSS moderne (`inset`, `aspect-ratio`, `var()`…).
 
 ## Da fare / idee
