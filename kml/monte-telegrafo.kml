@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>monte-telegrafo.kml</name>
+	<StyleMap id="m_ylw-pushpin1">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin3</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl2</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="inline31">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="inline6">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#inline26</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#inline28</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="inline26">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="s_ylw-pushpin0">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="inline27">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="inline21">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#inline27</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#inline22</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="inline113">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#inline</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#inline31</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin_hl2">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="inline">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="inline11">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="inline28">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="inline22">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="inline24">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#inline0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#inline11</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="inline0">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin10">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin30</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl20</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin3">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="m_ylw-pushpin2">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin30">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl20">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>monte Telegrafo</name>
+		<Placemark>
+			<name>monte Telegrafo</name>
+			<styleUrl>#inline24</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					9.31951587968461,44.33005384494799,0 9.319560953236541,44.33039005568763,0 9.319539971244058,44.33048826195726,0 9.319487987944013,44.33058527908703,0 9.319470581421569,44.33067019324417,0 9.319467771486485,44.33082952304509,0 9.319429526200127,44.33101500153983,0 9.319441945865083,44.33122518823689,0 9.319459135151078,44.33150503391312,0 9.319526169645654,44.33164143375298,0 9.319559829978354,44.33201808523007,0 9.319578623089642,44.33220409803509,0 9.319501436619067,44.33235861830933,0 9.319389552663026,44.33250694273682,0 9.318927026995921,44.33293021234952,0 9.318535056644064,44.33325418155315,0 9.318320127326141,44.33346456122339,0 9.318279775879716,44.33357648654935,0 9.318168744511198,44.3339380568423,0 9.318187232467942,44.33410013860782,0 9.318308114410637,44.33438058685906,0 9.318366123531206,44.33452371073574,0 9.318411296740418,44.33464617698377,0 9.318471367358098,44.33485230068593,0 9.318444351911999,44.33492500541401,0 9.318376743258803,44.33499811953431,0 9.317790150780851,44.33514379289322,0 9.317066637545988,44.33529663916435,0 9.316869840943614,44.33538891330753,0 9.316755374004867,44.33550079915043,0 9.316674698719394,44.33564318918386,0 9.316585985810935,44.33577246990046,0 9.316510857319427,44.33586692000412,0 9.316386571864278,44.33597884049535,0 9.316166843139484,44.33608761353593,0 9.31592728569802,44.33619649692859,0 9.315773235156776,44.33625147188285,0 9.31567155087744,44.33629570962256,0 9.31554239065758,44.33636409518626,0 9.315444499971065,44.33633603267533,0 9.315329383391436,44.33639412898368,0 9.315286046997802,44.3363831113786,0 9.315158121753104,44.33631398133266,0 9.314985713593016,44.33623263926285,0 9.314891591296179,44.33617019730556,0 9.314580618540333,44.3361398524768,0 9.314275899059206,44.336118439572,0 9.313974575714889,44.33597494347453,0 9.313811479379313,44.33585615860484,0 9.313688189805703,44.33584537140484,0 9.313496013797735,44.33588081347475,0 9.313333558821345,44.33593449654878,0 9.313253195828144,44.33593374186317,0 9.313130447431156,44.3359917232975,0 9.313088696287055,44.33602825631062,0 9.312983213921413,44.33615450209473,0 9.312853851198639,44.33625134403381,0 9.312733330415686,44.33635608836504,0 9.31262368803743,44.33646227140748,0 9.312504654482856,44.33657999098257,0 9.312401443361487,44.3366705943585,0 9.312284256344856,44.33675174827116,0 9.312182182958473,44.33684761546662,0 9.312265542737812,44.3369786338402,0 9.31214497749734,44.33702072112054,0 9.312035233405586,44.33704129114298,0 9.31193798345925,44.33711619439826,0 9.311831611855926,44.33717756015596,0 9.311697327906465,44.33720977018922,0 9.311522269538465,44.33731132315883,0 9.311433966997384,44.33738459080505,0 9.311212995993849,44.33749325493786,0 9.31112494442781,44.33757053566907,0 9.310963464029998,44.3376650242863,0 9.310733111935258,44.33780042543948,0 9.310451055678747,44.33792297883595,0 9.310042264676479,44.33812040450298,0 9.309760196672725,44.33824650735925,0 9.30951585723664,44.33837190768987,0 9.309408088837577,44.33846087357694,0 9.309276237431384,44.33858786792872,0 9.309119883110732,44.33881182024329,0 9.308980752066546,44.33898920591371,0 9.308862113566963,44.33914467611114,0 9.308791190309316,44.33923136709039,0 9.308662458066291,44.33937746599127,0 9.308618522139573,44.33958487650152,0 9.308590492251543,44.33978881001421,0 9.308616591658119,44.33988905948432,0 9.308648655379276,44.3399883984824,0 9.308551537942424,44.34006764737853,0 9.308311775456879,44.34016089788346,0 9.308061894201291,44.34027421927669,0 9.307879431421906,44.34038855362807,0 9.307761521488908,44.34043805356133,0 9.307636705678043,44.34041962407535,0 9.307047273407409,44.34020299734772,0 9.306629605869773,44.34015490706322,0 9.306270857519328,44.34015385539856,0 9.305951146980465,44.34019908712113,0 9.305581293803399,44.34044700781888,0 9.305236677750306,44.34064804471797,0 9.305077730460376,44.34081066931961,0 9.304885448958615,44.34105079506357,0 9.304607400709671,44.34125566413471,0 9.304215582161543,44.34146427285162,0 9.303890101326239,44.34166669703619,0 9.303583260610445,44.34182994633386,0 9.303187539155219,44.34207223745791,0 9.302929489367022,44.34215332294012,0 9.30257422092194,44.34226098001077,0 9.302275903970457,44.34229230785578,0 9.302119171638745,44.34233212776545,0 9.301960216036324,44.34246172574895,0 9.301834197819083,44.34255061856621,0 9.301609016073392,44.34262713300217,0 9.30108002032277,44.34272694615834,0 9.300454406250902,44.34282960599549,0 9.300254155015807,44.34297548960407,0 9.300045660629692,44.34303999435706,0 9.299876647923162,44.34306460186089,0 9.299163328490101,44.34300101191683,0 9.298615196850303,44.34300485172253,0 9.29819101026033,44.34303804064982,0 9.297894966702941,44.34301828776803,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>monte Telegrafo</name>
+			<styleUrl>#inline113</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					9.297906816317772,44.34302719904742,0 9.297799257268265,44.3429154039389,0 9.297603208265032,44.34280468368795,0 9.297368464080662,44.34262501371431,0 9.29718652793909,44.34252477167055,0 9.296781322636418,44.34239489297212,0 9.29654107276752,44.34217224866606,0 9.296508243005091,44.34187272465246,0 9.296691879492087,44.34167944146643,0 9.296950390935399,44.3412141981087,0 9.296808696020438,44.34101355569123,0 9.297208252873761,44.34067024237405,0 9.297553777493178,44.34051597759291,0 9.297744506842632,44.34029301130743,0 9.2977480718768,44.34005077289042,0 9.297650093109679,44.33983726867083,0 9.297261897758634,44.33958081149439,0 9.296980892923155,44.3394525029312,0 9.29680845148005,44.33908925876757,0 9.296875885006312,44.33862755802432,0 9.296977985279169,44.33802579359743,0 9.296864254282388,44.33766129749762,0 9.297017686680576,44.33735317463209,0 9.296720743398172,44.33735817935659,0 9.296421855593866,44.33745022515729,0 9.296092772598332,44.33750746193733,0 9.295986185246289,44.33748735458261,0 9.295799318344196,44.33755604774751,0 9.295633737034692,44.33756324985342,0 9.2954334345673,44.33760301225912,0 9.295121656092922,44.3375592050651,0 9.295011577404598,44.33742359939293,0 9.294879493327382,44.33736386958172,0 9.294546616800519,44.33751975428746,0 9.294260815996736,44.33762269648157,0 9.294100956849995,44.33751930207639,0 9.29423561375674,44.3374425114592,0 9.294204024372652,44.33739263385792,0 9.29439056442104,44.33731611969799,0 9.294467690225423,44.33723381512882,0 9.294545738375087,44.33720867900464,0 9.294643157168919,44.33710981064215,0 9.294835179795097,44.33703078479689,0 9.295170549374026,44.33702571975557,0 9.295323762316059,44.33697567623597,0 9.295340414923892,44.33686906615737,0 9.29530418592477,44.33683234588168,0 9.2948916108829,44.33671620853868,0 9.294568760199693,44.33661287450205,0 9.294327083419544,44.33658235944157,0 9.294085025299717,44.33664125447963,0 9.293765913046535,44.33675913509708,0 9.293507218277309,44.3369238041592,0 9.293212573300551,44.33712287572108,0 9.292784407684868,44.33731684861903,0 9.291989233388801,44.33785520834614,0 9.291727803782956,44.3381818507851,0 9.291282535791339,44.33836928823841,0 9.290913848317928,44.33866377634258,0 9.290792177382162,44.33892830150178,0 9.290773049802322,44.33921547814597,0 9.290786538744884,44.33941794512589,0 9.290688611097973,44.33949698855083,0 9.290312129197918,44.33944346223156,0 9.290011948605695,44.33966208045325,0 9.28992192694337,44.33993964479618,0 9.289799506535159,44.33999742383611,0 9.28962328041796,44.33999907303395,0 9.289260733712943,44.33967547890454,0 9.288952023842556,44.33945613332314,0 9.288671805235039,44.33937770504148,0 9.288425912731938,44.33928440230086,0 9.288408902312765,44.33913277819528,0 9.288517795713382,44.33889164023479,0 9.288523613077832,44.33866431137968,0 9.288424041058503,44.33820120092121,0 9.288561540639144,44.33799656788402,0 9.288581057746814,44.33784303481507,0 9.288416584687463,44.33757647260113,0 9.288398206448232,44.33740046293129,0 9.288498359009775,44.33726202707631,0 9.288538844578433,44.33693679514453,0 9.288532160697365,44.33663699925675,0 9.288424451321466,44.33643984450238,0 9.288411260174952,44.33628698017365,0 9.288673021649148,44.33588740034062,0 9.288693631539541,44.33555362824685,0 9.288915734691212,44.33534408547116,0 9.289003346660431,44.33504042157027,0 9.289141304013812,44.33485222247967,0 9.289098647005428,44.33467441846036,0 9.289257604414981,44.33409060189782,0 9.289317370313892,44.33382437407213,0 9.289422506787059,44.33363540898214,0 9.289393320940221,44.33350378881207,0 9.289365194158258,44.33343209235721,0 9.289457167782073,44.33307335907022,0 9.289587616032655,44.33275352258778,0 9.290077656929157,44.33223620951297,0 9.290370648260893,44.33195018116782,0 9.29154259154469,44.33088092983287,0 9.292039955290019,44.33063225066492,0 9.292526240534011,44.33035585992801,0 9.292769993004399,44.33010040123676,0 9.292785528315356,44.32999862580568,0 9.293016155172149,44.32971039738247,0 9.293367566006761,44.32948696319237,0 9.294304290830528,44.32898191011725,0 9.295399838251051,44.32850026316604,0 9.295606370862364,44.32827685258981,0 9.296232767111114,44.32817488331406,0 9.296703942728776,44.32819149329383,0 9.297117399996878,44.32811893487509,0 9.297329463724058,44.32800046328261,0 9.297713406438978,44.32793436986041,0 9.298436347304591,44.32773646160956,0 9.299535342937148,44.32758660972383,0 9.299983877621862,44.32759539983709,0 9.300651810964936,44.32753648722625,0 9.301997185509967,44.32729984821742,0 9.302396854507604,44.32732656946238,0 9.303329577112596,44.3275340933518,0 9.304225652457362,44.32785336224232,0 9.30518135853216,44.32746742036253,0 9.306412336624119,44.32708532519423,0 9.307391915753771,44.32673247834966,0 9.309020610466707,44.32644764732541,0 9.309282041394633,44.32632994369859,0 9.310444197627682,44.3262857867478,0 9.311109236747994,44.32593188786508,0 9.311570837592942,44.32550167339644,0 9.311697993152723,44.32539497573362,0 9.311820105381072,44.32510699949589,0 9.311749055724935,44.32492544281973,0 9.311468581035081,44.3247453184247,0 9.311290378766898,44.32451658154103,0 9.311185720549126,44.32411897475445,0 9.312398541865344,44.32387942168504,0 9.313045152184671,44.32363203939533,0 9.313422475300722,44.32367835187932,0 9.313783793946847,44.32385430599895,0 9.314561836569755,44.32387757820921,0 9.315035983011503,44.32387694025975,0 9.315343813523524,44.32373095068735,0 9.315581566868376,44.32372715968548,0 9.315485938168138,44.32312739453496,0 9.316733081714492,44.32316787655972,0 9.317459133245649,44.32335806435021,0 9.317876937047025,44.3233490263214,0 9.318427834281975,44.32310862159539,0 9.318806911020275,44.32294951295523,0 9.318839432694087,44.32278680484538,0 9.319110078492422,44.3227491542314,0 9.318939881929378,44.32178113746036,0 9.318941307864808,44.32170111261561,0 9.319218397760157,44.3213279085136,0 9.32047447997026,44.32083571456705,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>sentieri collina delle Grazie</name>
+			<styleUrl>#inline6</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					9.311456298834864,44.32476557069971,0 9.311098656423438,44.3250340025573,0 9.310684966229637,44.32510064756067,0 9.310690766047681,44.32531742060909,0 9.310481355378117,44.32538066206101,0 9.310447495740704,44.32544837888508,0 9.309816727387574,44.32557490547616,0 9.309467959358217,44.3257829604263,0 9.308810351672332,44.32574100666391,0 9.308601896580084,44.3258431332279,0 9.308322160049585,44.32586700587002,0 9.307843081413523,44.32598441310847,0 9.307423234203764,44.32604115930878,0 9.307060280796374,44.32605623796591,0 9.307041953089342,44.32614400423943,0 9.306408306877444,44.32618693031913,0 9.30624282577792,44.32613896142259,0 9.30551422259777,44.32629850822357,0 9.305252620826645,44.32637191675852,0 9.303962302314668,44.3265158598252,0 9.303730283673648,44.32642080745321,0 9.303435992293263,44.32651308263255,0 9.303102075225008,44.32645896056464,0 9.302748884843346,44.32644870059679,0 9.302550782497898,44.32640777451044,0 9.302419147935108,44.32626825057841,0 9.301899725778743,44.32628100505762,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>sentieri collina delle Grazie</name>
+			<styleUrl>#inline21</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<coordinates>
+					9.303716422035251,44.32641918301572,0 9.303665962151799,44.32630565140249,0 9.303547420519628,44.32619699837946,0 9.30354008307056,44.32598763865853,0 9.303328719304071,44.32594213257237,0 9.303023256251279,44.32573664116612,0 9.302439660700834,44.32559286401907,0 9.302356288597073,44.3255249437195,0 9.302184061616217,44.32544676512071,0 9.301970772167355,44.32533248914385,0 9.301805523591892,44.32522169287862,0 9.301795747258307,44.32514004705332,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark>
+			<name>santuario Nostra Signora delle Grazie</name>
+			<LookAt>
+				<longitude>9.305356354318741</longitude>
+				<latitude>44.32451956250367</latitude>
+				<altitude>0</altitude>
+				<heading>0.3207740076905306</heading>
+				<tilt>46.68130247448328</tilt>
+				<range>1077.443971839967</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.301051810567918,44.32511992071567,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio - monte Telegrafo</name>
+			<LookAt>
+				<longitude>9.301255588364914</longitude>
+				<latitude>44.32699393538827</latitude>
+				<altitude>0</altitude>
+				<heading>-6.346082659217437</heading>
+				<tilt>19.33813522321785</tilt>
+				<range>1445.217286468348</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.299546867823274,44.32758909770048,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio - Madonnetta</name>
+			<open>1</open>
+			<LookAt>
+				<longitude>9.294618155557497</longitude>
+				<latitude>44.33242176842463</latitude>
+				<altitude>0</altitude>
+				<heading>-6.206467011843638</heading>
+				<tilt>26.04170132895712</tilt>
+				<range>1631.839722783877</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.289428380486946,44.33352060150056,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>S.Andrea di Rovereto</name>
+			<open>1</open>
+			<LookAt>
+				<longitude>9.298393489028582</longitude>
+				<latitude>44.32899091068721</latitude>
+				<altitude>0</altitude>
+				<heading>0.3159086975808956</heading>
+				<tilt>46.68453295799908</tilt>
+				<range>1571.817909759913</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.290353634938523,44.3319486522548,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio - Campodonico e  monte Telegrafo</name>
+			<LookAt>
+				<longitude>9.298159261615057</longitude>
+				<latitude>44.34256411899389</latitude>
+				<altitude>0</altitude>
+				<heading>1.670287459072778</heading>
+				<tilt>10.63927582000853</tilt>
+				<range>618.0727713109111</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.297931645012712,44.34307448853935,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>baita Facciu</name>
+			<LookAt>
+				<longitude>9.299711581537663</longitude>
+				<latitude>44.34315545667982</latitude>
+				<altitude>0</altitude>
+				<heading>-25.42296623092625</heading>
+				<tilt>0</tilt>
+				<range>566.6850888521732</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.298387170134195,44.34297449151566,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio - sentieri collina delle Grazie</name>
+			<open>1</open>
+			<LookAt>
+				<longitude>9.303853284549573</longitude>
+				<latitude>44.32633473868203</latitude>
+				<altitude>0</altitude>
+				<heading>-6.349722336498514</heading>
+				<tilt>43.88173176725721</tilt>
+				<range>900.1887869060893</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.301770214278237,44.32629731934556,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio - sentieri collina delle Grazie</name>
+			<open>1</open>
+			<LookAt>
+				<longitude>9.308336375172244</longitude>
+				<latitude>44.3264943658639</latitude>
+				<altitude>0</altitude>
+				<heading>-6.34289503262197</heading>
+				<tilt>23.12065830511634</tilt>
+				<range>1783.346455349408</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.311495402166496,44.32472248345373,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>crocevia - Campodonico - Sanguineto - Maxena - San Lorenzo di Leivi</name>
+			<LookAt>
+				<longitude>9.301434585675109</longitude>
+				<latitude>44.34327686033426</latitude>
+				<altitude>0</altitude>
+				<heading>-54.18312296995774</heading>
+				<tilt>0</tilt>
+				<range>711.3970618682179</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.302610167020898,44.34224069664567,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio Sanguineto - San Terenziano</name>
+			<LookAt>
+				<longitude>9.310164607872652</longitude>
+				<latitude>44.34163238131642</latitude>
+				<altitude>0</altitude>
+				<heading>-54.17702117956184</heading>
+				<tilt>0</tilt>
+				<range>1552.892093799439</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin1</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.309448098282594,44.33841702983438,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>case Costa</name>
+			<LookAt>
+				<longitude>9.308112507682436</longitude>
+				<latitude>44.34229465595374</latitude>
+				<altitude>0</altitude>
+				<heading>-54.17845546655975</heading>
+				<tilt>0</tilt>
+				<range>1571.121379365384</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.305402750339747,44.34057022209161,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio</name>
+			<LookAt>
+				<longitude>9.316692405609768</longitude>
+				<latitude>44.33848929114123</latitude>
+				<altitude>0</altitude>
+				<heading>-54.17245890270569</heading>
+				<tilt>0</tilt>
+				<range>1650.398845955262</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.315437741069326,44.33639512495243,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>San Pier di Canne - Maxena case sparse</name>
+			<LookAt>
+				<longitude>9.320260252074178</longitude>
+				<latitude>44.33006044260971</latitude>
+				<altitude>0</altitude>
+				<heading>-6.844191259379487</heading>
+				<tilt>0</tilt>
+				<range>249.976565161044</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.31952956976534,44.33002634417483,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>monte Telegrafo</name>
+			<LookAt>
+				<longitude>9.30710178532305</longitude>
+				<latitude>44.32744243742035</latitude>
+				<altitude>0</altitude>
+				<heading>-6.343757650455224</heading>
+				<tilt>23.12063929919072</tilt>
+				<range>1777.957600227221</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.304243601870416,44.32790103032392,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>ponte sul Rio Campodonico</name>
+			<LookAt>
+				<longitude>9.301710275431331</longitude>
+				<latitude>44.33770890363432</latitude>
+				<altitude>0</altitude>
+				<heading>-12.61264764101036</heading>
+				<tilt>3.47482069979251</tilt>
+				<range>2995.506685610397</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.289821121593462,44.33999238222204,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio</name>
+			<LookAt>
+				<longitude>9.295156539410117</longitude>
+				<latitude>44.33785848200433</latitude>
+				<altitude>0</altitude>
+				<heading>-12.7060597704497</heading>
+				<tilt>32.88933029249058</tilt>
+				<range>555.6737670377929</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.294244565383082,44.33763070211005,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>salita Descalzi</name>
+			<LookAt>
+				<longitude>9.311326249569046</longitude>
+				<latitude>44.33256801726537</latitude>
+				<altitude>0</altitude>
+				<heading>-6.475768270569549</heading>
+				<tilt>8.512674887380909</tilt>
+				<range>4037.537894613709</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.320341729430279,44.32080776331235,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>santuario Madonna dell&apos;Olivo - Bacezza</name>
+			<LookAt>
+				<longitude>9.311326249569046</longitude>
+				<latitude>44.33256801726537</latitude>
+				<altitude>0</altitude>
+				<heading>-6.475768270569549</heading>
+				<tilt>8.512674887380909</tilt>
+				<range>4037.537894613709</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.318440455159019,44.32269450863462,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>chiesa San Martino di Maxena</name>
+			<LookAt>
+				<longitude>9.31651677272783</longitude>
+				<latitude>44.33478123995537</latitude>
+				<altitude>0</altitude>
+				<heading>-6.504041611830023</heading>
+				<tilt>30.31336239302046</tilt>
+				<range>1379.20324531866</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin10</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.317454008810493,44.33507096118456,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>bivio</name>
+			<LookAt>
+				<longitude>9.299129126493247</longitude>
+				<latitude>44.33928325717915</latitude>
+				<altitude>0</altitude>
+				<heading>-2.252965531055441</heading>
+				<tilt>0</tilt>
+				<range>1655.400770214174</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin2</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>9.296916878387403,44.33739949909097,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>
