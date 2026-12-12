@@ -51,6 +51,11 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
 - **2026-12-12 (anteprima e avvertenze)**:
   - Eliminata anteprima.html, che conteneva la stessa mappa della home. Il pulsante in percorsi.html ora porta a `index.html#carta` con il testo "Carta escursionistica ufficiale su mappa". Pagina tolta dalla sitemap; tutti i `lastmod` portati a 2026-12-12.
   - `.warn` ora è largo quanto il wrap; da 56rem in su l'elenco va su due colonne.
+- **2026-12-12 (schede facts)**:
+  - percorsi.html: Sentiero Liguria (#13) e Lungo Entella (#ciclabile) diventano `.itin` con il riquadro `dl.facts`. Sentiero Liguria: segnavia sentiero_liguria.svg, 6 ore, 17 km - 550 m, Turistico-Escursionistico. Ciclabile: 30 minuti in bici, 4 km fino a Carasco, dislivello trascurabile, Turistico, senza segnavia.
+  - style.css: la prima colonna di `.facts` su mobile passa da `minmax(6.5rem,auto)` a `minmax(6.5rem,40%)`, perché le etichette lunghe schiacciavano i valori.
+  - La Ciclovia dell'Ardesia resta senza riquadro.
+- **2026-12-12 (foto ciclabile)**: in percorsi.html la foto grande lungo-entella.jpg è sostituita da una `.strip` con tre ritagli 370×400 (img/foto/ciclabile/entella01–03.jpg) ricavati da galleria/044, 041 e 042. lungo-entella.jpg non è più usata.
 - **Falsi positivi noti del validatore html5validator** (versione datata): `fetchpriority` sulle img e le proprietà CSS moderne (`inset`, `aspect-ratio`, `var()`…).
 
 ## Da fare / idee
