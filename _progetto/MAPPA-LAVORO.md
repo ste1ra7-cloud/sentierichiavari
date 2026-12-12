@@ -56,6 +56,7 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
   - style.css: la prima colonna di `.facts` su mobile passa da `minmax(6.5rem,auto)` a `minmax(6.5rem,40%)`, perché le etichette lunghe schiacciavano i valori.
 - **2026-12-12 (foto ciclabile)**: in percorsi.html la foto grande lungo-entella.jpg è sostituita da una `.strip` con tre ritagli 370×400 (img/foto/ciclabile/entella01–03.jpg) ricavati da galleria/044, 041 e 042. lungo-entella.jpg non è più usata.
 - **2026-12-12 (Ciclovia dell'Ardesia)**: #ciclovia-ardesia diventa `.itin` con `dl.facts` (segnavia ciclovia.svg "lettera A bianca su fondo blu", tempo variabile, 35 km circa fino a Gattorna, Turistico per MTB e Gravel) e con una `.strip` di img/foto/fontanabuona/fontanabuona01–03.jpg. Ora tutte le sezioni di percorsi.html hanno la scheda dati.
+- **2026-12-12 (paragrafi larghi)**: su richiesta dell'utente curiosita.html, video.html e obiettivo.html hanno `<main class="wide">`, che toglie il limite di 68ch a paragrafi, h2, h3 ed elenchi (regola `.wide …{max-width:none}`). Le altre pagine restano a 68ch; per estenderlo basta aggiungere `class="wide"` al loro `<main>`.
 - **Falsi positivi noti del validatore html5validator** (versione datata): `fetchpriority` sulle img e le proprietà CSS moderne (`inset`, `aspect-ratio`, `var()`…).
 
 ## Da fare / idee
