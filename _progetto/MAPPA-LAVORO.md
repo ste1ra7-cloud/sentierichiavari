@@ -43,8 +43,13 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
   - style.css: il separatore tra le sezioni di percorsi.html passa da `.itin+.itin` a `.itin~.section`, così compare anche prima di Sentiero Liguria, Lungo Entella e Ciclovia dell'Ardesia (sezioni senza `.itin`).
 - **2026-12-10 (home)**: in index.html aggiunto il blocco "Carta escursionistica ufficiale delle Creuze di Chiavari" (Comune di Chiavari). È un embed Google My Maps caricato al clic (`.embed.map`), messo tra le cartine e la donazione; aggiunto il simbolo `i-map` allo sprite. È la stessa mappa (stesso `mid`) di anteprima.html. Privacy invariata: la sezione "Contenuti di terze parti" copre già la mappa.
 - **2026-12-10 (privacy)**: la sezione "Dati di navigazione" diventa "Hosting e dati di navigazione": GitHub Pages (USA), log degli IP per sicurezza, trasferimenti negli USA con EU-U.S. Data Privacy Framework e SCC. Aggiornata la data a dicembre 2026. Non servono banner cookie: niente analytics, font locali, embed Google caricati al clic, social solo come link, nessun modulo di contatto (solo mailto).
+- **2026-12-12 (avvertenze)**:
+  - percorsi.html: riquadro `aside.warn#avvertenze` "Prima di partire" (informazioni indicative, escursione sotto la propria responsabilità, nessuna garanzia di percorribilità, 112), messo prima dell'indice.
+  - Footer di tutte le pagine: link "Avvertenze sui percorsi" accanto all'informativa privacy (nella 404 con percorso `/percorsi.html#avvertenze`).
+  - style.css: classe `.warn`. Corretto anche uno scorrimento orizzontale su mobile già presente in percorsi.html: `.split` ora usa `minmax(0,1fr)`, altrimenti la cartina da 434 px allargava la griglia.
+  - Banner cookie e termini e condizioni non necessari: il sito non installa cookie ed è non commerciale.
+- **2026-12-12 (PDF)**: tolto da percorsi.html il link di download "Carta dei sentieri di Chiavari (PDF)". Il file img/carta_sentieri_chiavari.pdf resta nella cartella e non è più linkato da nessuna pagina.
 - **Falsi positivi noti del validatore html5validator** (versione datata): `fetchpriority` sulle img e le proprietà CSS moderne (`inset`, `aspect-ratio`, `var()`…).
 
 ## Da fare / idee
-- Valutare una versione più leggera della carta PDF da affiancare all'originale.
 - Inviare la sitemap a Google Search Console dopo il push.
