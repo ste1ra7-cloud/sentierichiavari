@@ -6,9 +6,8 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
 ## Struttura
 | File | Contenuto |
 |---|---|
-| index.html | Home: hero con logo, 3 riquadri, testo introduttivo, cartine, donazione PayPal |
-| percorsi.html | 12 itinerari con segnavia, scheda tempi e dislivelli, download di cartine e KML, ciclabili |
-| anteprima.html | Mappa Google My Maps caricata al clic (linkata solo da percorsi.html) |
+| index.html | Home: hero con logo, 3 riquadri, testo introduttivo, cartine, carta ufficiale Google My Maps (`#carta`, caricata al clic), donazione PayPal |
+| percorsi.html | Avvertenze (`#avvertenze`), 12 itinerari con segnavia, scheda tempi e dislivelli, download di cartine e KML, ciclabili |
 | curiosita.html | Fioriture, mulini, scaffa, edicole votive, sorgenti |
 | galleria.html | Galleria foto con lightbox (`<dialog>`) |
 | video.html | Video YouTube nocookie caricati al clic |
@@ -17,7 +16,7 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
 | css/style.css | Unico foglio di stile (font Montserrat locali) |
 | js/main.js | Menu mobile, anno nel copyright, torna su, embed al clic, lightbox |
 | sitemap.xml, robots.txt | SEO (la sitemap non include la 404) |
-| img/, kml/, fonts/ | Risorse. La cartina PDF (img/carta_sentieri_chiavari.pdf, 14,6 MB) NON va toccata |
+| img/, kml/, fonts/ | Risorse. La carta PDF (img/carta_sentieri_chiavari.pdf, 14,6 MB) non è più linkata ma resta nella cartella: NON va toccata |
 
 ## Regole del codice
 - CSP via `<meta>`: solo `'self'`. Quindi niente `style=""`, niente `<style>`, niente script inline e niente handler `on…`. Le immagini possono venire solo dal sito, non da `data:`.
@@ -49,6 +48,9 @@ La cartella `_progetto/` non viene pubblicata, perché Jekyll ignora le cartelle
   - style.css: classe `.warn`. Corretto anche uno scorrimento orizzontale su mobile già presente in percorsi.html: `.split` ora usa `minmax(0,1fr)`, altrimenti la cartina da 434 px allargava la griglia.
   - Banner cookie e termini e condizioni non necessari: il sito non installa cookie ed è non commerciale.
 - **2026-12-12 (PDF)**: tolto da percorsi.html il link di download "Carta dei sentieri di Chiavari (PDF)". Il file img/carta_sentieri_chiavari.pdf resta nella cartella e non è più linkato da nessuna pagina.
+- **2026-12-12 (anteprima e avvertenze)**:
+  - Eliminata anteprima.html, che conteneva la stessa mappa della home. Il pulsante in percorsi.html ora porta a `index.html#carta` con il testo "Carta escursionistica ufficiale su mappa". Pagina tolta dalla sitemap; tutti i `lastmod` portati a 2026-12-12.
+  - `.warn` ora è largo quanto il wrap; da 56rem in su l'elenco va su due colonne.
 - **Falsi positivi noti del validatore html5validator** (versione datata): `fetchpriority` sulle img e le proprietà CSS moderne (`inset`, `aspect-ratio`, `var()`…).
 
 ## Da fare / idee

@@ -212,8 +212,9 @@ footer .wrap>p{max-width:none}
 }
 
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
-.warn{background:var(--s1);border-radius:var(--r);border-left:5px solid var(--yellow);padding:1rem 1.25rem;margin:1.5rem 0 2rem;max-width:var(--measure);scroll-margin-top:84px}
+.warn{background:var(--s1);border-radius:var(--r);border-left:5px solid var(--yellow);padding:1rem 1.25rem;margin:1.5rem 0 2rem;scroll-margin-top:84px}
 .warn h2{margin:0 0 .5rem;font-size:1.15rem}
 .warn ul{margin:.5rem 0;padding-left:1.2rem}
-.warn li{margin:.25rem 0}
+.warn li{margin:.25rem 0;break-inside:avoid}
+@media (min-width:56rem){.warn{padding:1.25rem 1.75rem}.warn ul{columns:2;column-gap:2.5rem}}
 .warn p:last-child{margin-bottom:0}
